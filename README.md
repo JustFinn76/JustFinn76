@@ -13,7 +13,7 @@ I'm a double major in Computer Science and Physics & Quantum Computing at the Un
 |---|---|
 | [DnD-Business-Simulation](https://github.com/JustFinn76/DnD-Business-Simulation) | Monte Carlo simulation of running a business in D&D 5e, based on the Thieves Guild business tables. It rolls every d100 outcome and charts 10-year profit distributions. |
 | [Two-Deck-Hearts-](https://github.com/JustFinn76/Two-Deck-Hearts-) | Analysis of the point totals when my friends and I play Hearts with two decks. The totals form three humps because of the two 13-point queens. |
-| [below](https://github.com/trystind38/below) | Team dungeon crawler written in Rust for a 7-person game development course. Procedurally generated rooms using Delaunay triangulation. I contribute to the team repo. |
+| [below](https://github.com/trystind38/below) | Team dungeon crawler written in Rust for a 7-person game development course. I worked on the proc-gen to procedurally generated rooms using Delaunay triangulation. |
  
 ## Tech
  
